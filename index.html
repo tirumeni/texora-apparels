@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Texora Apparels | Tiruppur Garment Manufacturing &amp; Export Demo</title>
+  <meta name="description" content="Explore Texora Apparels, a fictional Tiruppur garment manufacturing and export brand. Browse knitted apparel, see how it is made and try the bulk-order enquiry form.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Texora Apparels | Made in Tiruppur. Worn worldwide.">
+  <meta property="og:description" content="A fictional garment manufacturing and export showcase from Tiruppur, India.">
+  <meta property="og:image" content="assets/images/fabrics-1280.webp">
+  <link rel="icon" href="assets/images/texora-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5.2 6.7h13.6M5.2 17.3h13.6"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3V8l6 4 2-9h3l1 18H3Zm4-4v1m5-1v1m5-1v1"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s7-3 8-9V5l-8-3-8 3v8c1 6 8 9 8 9Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-knit" viewBox="0 0 24 24"><circle cx="11" cy="12" r="8"/><path d="M4 8c6 1 11 5 14 9M7 5c5 2 9 5 12 9M4 15c3-3 8-5 13-7m-9 12c2-3 6-5 11-6m-4 5c1 3 5 3 6 0"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2c3 5 7.5 8.5 7.5 13a7.5 7.5 0 1 1-15 0C4.5 10.5 9 7 12 2Z"/><path d="M8 15a4 4 0 0 0 4 4"/></symbol>
+    <symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8 8l12 12M8 16 20 4m-6 10 6 6"/></symbol>
+    <symbol id="i-needle" viewBox="0 0 24 24"><path d="M4 20s2-7 6-11l4-4c2-2 5-2 6-1s1 4-1 6l-4 4c-4 4-11 6-11 6Zm11-11 2-2m-5 11c1 3 6 4 8 1"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H3v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7h-4M7 14h10v7H7zM6 11h1"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 4.5v9L12 21l-9-4.5v-9L12 3Zm0 9 9-4.5M12 12 3 7.5M12 12v9m4.5-11.2-9-4.5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4c1 8-2 15-9 15a6 6 0 0 1-6-6c0-7 8-7 15-9ZM4 21c3-5 7-8 12-11"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M8 5H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-3M8 3h8v4H8zM8 12h8m-8 4h5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.5-3.5A8.5 8.5 0 1 1 21 11.5ZM8 11.5h8"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4m-9.5-12v5m-2.5-2.5h5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="m7 3 3 5-2 2a13 13 0 0 0 6 6l2-2 5 3-1 3c-.4 1-1.5 1-2.5 1A18 18 0 0 1 3 6.5C3 5.5 3 4.4 4 4l3-1Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="utility">
+    <div class="container utility-inner">
+      <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Tiruppur, Tamil Nadu, India</span>
+      <span class="demo-note">Fictional demo brand</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Texora Apparels home">
+        <img src="assets/images/texora-mark.svg" width="46" height="46" alt="">
+        <span>Texora<small>APPARELS</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+      <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#manufacturing">Manufacturing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="button primary nav-quote" href="#enquiry">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="assets/images/fabrics-960.webp" srcset="assets/images/fabrics-640.webp 640w, assets/images/fabrics-960.webp 960w, assets/images/fabrics-1280.webp 1280w, assets/images/fabrics-1536.webp 1536w" sizes="(max-width: 759px) 100vw, 50vw" width="1536" height="1024" fetchpriority="high" alt="Layers of brightly coloured knit fabrics with visible cotton texture">
+        <span class="hero-caption">Cotton knits <span></span> Tiruppur, India</span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Garment manufacturing &amp; export</p>
+          <h1 id="hero-title">Made in Tiruppur.<br><em>Worn worldwide.</em></h1>
+          <p class="hero-summary">From the first fabric swatch to the final carton, explore knitwear manufacturing for brands, wholesalers and sourcing teams.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Explore Products</a>
+            <a class="button outline" href="#enquiry">Request a Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pillars" aria-label="Manufacturing focus">
+      <ul class="container pillars-grid">
+        <li><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-factory"/></svg></span><div><strong>End-to-End Production</strong><span>Knitting to final packing</span></div></li>
+        <li><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span><div><strong>Custom Apparel</strong><span>Fabrics, finishes and labels</span></div></li>
+        <li><span class="feature-icon orange"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><div><strong>Quality at Every Stage</strong><span>Checks from fabric to finish</span></div></li>
+        <li><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span><div><strong>Export Preparation</strong><span>Buyer-specific packing</span></div></li>
+      </ul>
+    </div>
+
+    <section id="products" class="section catalogue">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">Product catalogue</p>
+          <h2>Explore Our Garment Range</h2>
+          <p>From everyday cotton basics to custom production for your brand.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter product categories" hidden>
+          <button type="button" aria-pressed="true" data-filter="all"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg> All Products</button>
+          <button type="button" aria-pressed="false" data-filter="T-shirts">T-shirts</button>
+          <button type="button" aria-pressed="false" data-filter="Polo shirts">Polo shirts</button>
+          <button type="button" aria-pressed="false" data-filter="Innerwear">Innerwear</button>
+          <button type="button" aria-pressed="false" data-filter="Kidswear">Kidswear</button>
+          <button type="button" aria-pressed="false" data-filter="Sportswear">Sportswear</button>
+          <button type="button" aria-pressed="false" data-filter="Custom garments">Custom garments</button>
+        </div>
+        <p id="filter-status" class="sr-only" role="status"></p>
+        <div class="product-grid">
+          <article class="product-card" data-product="T-shirts">
+            <div class="product-image"><img src="assets/images/t-shirts.webp" width="508" height="508" loading="lazy" decoding="async" alt="Folded crew-neck cotton T-shirts in a range of colours"></div>
+            <div class="product-info"><h3>T-shirts</h3><p>Crew necks, relaxed fits and everyday cotton jersey basics.</p><a class="text-link" href="#enquiry" data-enquire="T-shirts" aria-label="Enquire about T-shirts">Enquire now</a></div>
+          </article>
+          <article class="product-card" data-product="Polo shirts">
+            <div class="product-image"><img src="assets/images/polo-shirts.webp" width="508" height="508" loading="lazy" decoding="async" alt="Folded petrol-blue piqué polo shirt with a ribbed collar"></div>
+            <div class="product-info"><h3>Polo shirts</h3><p>Cotton piqué polos for retail collections, teams and uniforms.</p><a class="text-link" href="#enquiry" data-enquire="Polo shirts" aria-label="Enquire about polo shirts">Enquire now</a></div>
+          </article>
+          <article class="product-card" data-product="Innerwear">
+            <div class="product-image"><img src="assets/images/innerwear.webp" width="508" height="508" loading="lazy" decoding="async" alt="Cotton boxer briefs in teal, navy and grey"></div>
+            <div class="product-info"><h3>Innerwear</h3><p>Soft cotton and stretch-knit essentials for everyday wear.</p><a class="text-link" href="#enquiry" data-enquire="Innerwear" aria-label="Enquire about innerwear">Enquire now</a></div>
+          </article>
+          <article class="product-card" data-product="Kidswear">
+            <div class="product-image"><img src="assets/images/kidswear.webp" width="508" height="508" loading="lazy" decoding="async" alt="Brightly coloured children's T-shirts and shorts laid out in sets"></div>
+            <div class="product-info"><h3>Kidswear</h3><p>Soft knit tees, shorts and coordinated sets for children.</p><a class="text-link" href="#enquiry" data-enquire="Kidswear" aria-label="Enquire about kidswear">Enquire now</a></div>
+          </article>
+          <article class="product-card" data-product="Sportswear">
+            <div class="product-image"><img src="assets/images/sportswear.webp" width="508" height="508" loading="lazy" decoding="async" alt="Cobalt training jersey and dark performance shorts"></div>
+            <div class="product-info"><h3>Sportswear</h3><p>Training tees and shorts in lightweight performance knits.</p><a class="text-link" href="#enquiry" data-enquire="Sportswear" aria-label="Enquire about sportswear">Enquire now</a></div>
+          </article>
+          <article class="product-card" data-product="Custom garments">
+            <div class="product-image"><img src="assets/images/custom-garments.webp" width="508" height="508" loading="lazy" decoding="async" alt="Garments on wooden hangers beside coordinated fabric swatches"></div>
+            <div class="product-info"><h3>Custom garments</h3><p>Private-label styles developed around your tech pack and trims.</p><a class="text-link" href="#enquiry" data-enquire="Custom garments" aria-label="Enquire about custom garments">Enquire now</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container split">
+        <figure class="about-figure">
+          <img src="assets/images/factory-floor.webp" width="764" height="508" loading="lazy" decoding="async" alt="Light-filled garment production floor with rows of sewing stations">
+          <figcaption><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span> Tiruppur, Tamil Nadu <small>Illustrative factory image</small></figcaption>
+        </figure>
+        <div class="section-heading about-copy">
+          <p class="eyebrow">About Texora</p>
+          <h2>Rooted in Tiruppur.<br>Built around your brief.</h2>
+          <p>Texora Apparels is a fictional garment export brand inspired by Tiruppur’s knitwear industry. The showcase follows the choices an apparel buyer makes from fabric selection and sample approval to bulk production and packing.</p>
+          <ul class="check-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Sample development from sketches or tech packs</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Fabric, trim and labelling options for private label</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Production planning around the agreed delivery window</li>
+          </ul>
+          <a class="button outline" href="#manufacturing">See How It’s Made</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="manufacturing" class="section manufacturing">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">Manufacturing process</p>
+          <h2>From Yarn to Finished Garment</h2>
+          <p>Six stages turn a fabric specification into a packed garment order.</p>
+        </div>
+        <ol class="process">
+          <li><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-knit"/></svg></span><h3>Knitting</h3><p>Yarn becomes jersey, piqué or rib fabric.</p></li>
+          <li><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-drop"/></svg></span><h3>Dyeing</h3><p>Fabric is dyed to the approved shade.</p></li>
+          <li><span class="feature-icon orange"><svg class="icon" aria-hidden="true"><use href="#i-cut"/></svg></span><h3>Cutting</h3><p>Fabric panels are cut to the size pattern.</p></li>
+          <li><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-needle"/></svg></span><h3>Stitching</h3><p>Panels are sewn and seams checked.</p></li>
+          <li><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-print"/></svg></span><h3>Printing</h3><p>Approved artwork is applied to the garment.</p></li>
+          <li><span class="feature-icon orange"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span><h3>Packing</h3><p>Finished pieces are labelled, sorted and boxed.</p></li>
+        </ol>
+        <div class="capabilities">
+          <div class="capabilities-intro">
+            <p class="eyebrow">Manufacturing capabilities</p>
+            <h3>Options for your next collection</h3>
+          </div>
+          <dl class="capability-list">
+            <div><dt>Fabric development</dt><dd>Single jersey, piqué, rib and stretch blends</dd></div>
+            <div><dt>Sampling &amp; size sets</dt><dd>Fit samples, size grading and buyer approvals</dd></div>
+            <div><dt>Decoration &amp; trims</dt><dd>Screen printing, embroidery and private labels</dd></div>
+            <div><dt>Order preparation</dt><dd>Size assortments, barcode labels and carton markings</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="quality" class="section quality">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">Quality &amp; sustainability</p>
+          <h2>What We Would Check and Track</h2>
+          <p>Examples of quality controls and resource decisions for a garment order.</p>
+        </div>
+        <div class="quality-grid">
+          <article>
+            <div class="quality-title"><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Quality assurance</h3></div>
+            <p>Compare bulk fabric to approved swatches, then check measurements, stitching and appearance during assembly and before packing.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Shade, shrinkage and fabric weight checks</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> In-line and final garment inspection</li>
+            </ul>
+          </article>
+          <article>
+            <div class="quality-title"><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></span><h3>Responsible production</h3></div>
+            <p>Plan marker layouts to reduce offcuts, separate usable scraps and discuss packaging and fabric choices with the buyer.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Cutting plans that reduce fabric waste</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Material and packaging options by order</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-texora" class="section why">
+      <div class="container why-inner">
+        <div class="section-heading">
+          <p class="eyebrow">Why choose Texora</p>
+          <h2>A clearer way to plan a bulk order</h2>
+        </div>
+        <div class="why-grid">
+          <article><span class="feature-icon blue"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg></span><h3>Agreed specifications</h3><p>Review fit, fabric, colour and trims at the sample stage.</p></article>
+          <article><span class="feature-icon teal"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Defined milestones</h3><p>Set approval dates and delivery targets before bulk production.</p></article>
+          <article><span class="feature-icon orange"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span><h3>Tailored packing</h3><p>Specify size ratios, labels and carton details for your order.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Factory &amp; product gallery</p>
+          <h2>A Closer Look at the Details</h2>
+          <p>Illustrative views of garment production and finished knitwear.</p>
+        </div>
+        <div class="gallery-grid">
+          <a class="gallery-item gallery-wide" href="assets/images/factory-floor.webp">
+            <img src="assets/images/factory-floor.webp" width="764" height="508" loading="lazy" decoding="async" alt="Sewing workstations on a bright garment factory floor">
+            <span class="gallery-caption">Production floor</span><span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+          </a>
+          <a class="gallery-item" href="assets/images/knitting-floor.webp">
+            <img src="assets/images/knitting-floor.webp" width="764" height="508" loading="lazy" decoding="async" alt="Circular knitting machines with white yarn cones">
+            <span class="gallery-caption">Knitting</span><span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+          </a>
+          <a class="gallery-item" href="assets/images/stitching.webp">
+            <img src="assets/images/stitching.webp" width="764" height="508" loading="lazy" decoding="async" alt="Worker guiding teal fabric through an industrial sewing machine">
+            <span class="gallery-caption">Stitching</span><span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+          </a>
+          <a class="gallery-item" href="assets/images/fabric-check.webp">
+            <img src="assets/images/fabric-check.webp" width="764" height="508" loading="lazy" decoding="async" alt="Hands checking cut fabric against a colour swatch">
+            <span class="gallery-caption">Fabric inspection</span><span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+          </a>
+          <a class="gallery-item" href="assets/images/t-shirts.webp">
+            <img src="assets/images/t-shirts.webp" width="508" height="508" loading="lazy" decoding="async" alt="A stack of finished cotton T-shirts">
+            <span class="gallery-caption">Finished knitwear</span><span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="enquiry" class="section enquiry">
+      <div class="container enquiry-inner">
+        <div class="section-heading enquiry-intro">
+          <p class="eyebrow">Bulk-order enquiry</p>
+          <h2>Tell us what you’re sourcing.</h2>
+          <p>Share your garment category, quantity and target delivery window. Add any fabric, colour or branding details you already have.</p>
+          <div class="enquiry-fabric"><img src="assets/images/fabrics-640.webp" width="640" height="427" loading="lazy" decoding="async" alt=""></div>
+        </div>
+        <form id="enquiry-form" class="enquiry-form" method="post">
+          <fieldset>
+            <legend>Request a quote</legend>
+            <p id="form-note" class="form-note">Demo form. Use sample details. All fields are required.</p>
+            <div class="form-grid">
+              <div class="field"><label for="customer-name">Customer name</label><input id="customer-name" name="name" autocomplete="name" placeholder="Full name" maxlength="100" required></div>
+              <div class="field"><label for="company">Company name</label><input id="company" name="company" autocomplete="organization" placeholder="Company or brand" maxlength="120" required></div>
+              <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="Work email" maxlength="254" required></div>
+              <div class="field">
+                <label for="phone">Mobile number</label>
+                <div class="phone-controls">
+                  <label class="sr-only" for="phone-country">Country calling code</label>
+                  <select id="phone-country" name="phone_country_code" autocomplete="tel-country-code" required>
+                    <option value="+91" data-lengths="10" data-trunk="0" selected>+91 India</option>
+                    <option value="+93" data-lengths="9" data-trunk="0">+93 Afghanistan</option>
+                    <option value="+355" data-lengths="9" data-trunk="0">+355 Albania</option>
+                    <option value="+213" data-lengths="9" data-trunk="0">+213 Algeria</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 American Samoa</option>
+                    <option value="+376" data-lengths="6,9">+376 Andorra</option>
+                    <option value="+244" data-lengths="9">+244 Angola</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Anguilla</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Antigua &amp; Barbuda</option>
+                    <option value="+54" data-lengths="10,11" data-trunk="0">+54 Argentina</option>
+                    <option value="+374" data-lengths="8" data-trunk="0">+374 Armenia</option>
+                    <option value="+297" data-lengths="7">+297 Aruba</option>
+                    <option value="+247" data-lengths="5">+247 Ascension Island</option>
+                    <option value="+61" data-lengths="9" data-trunk="0">+61 Australia</option>
+                    <option value="+43" data-lengths="7,8,9,10,11,12,13" data-trunk="0">+43 Austria</option>
+                    <option value="+994" data-lengths="9" data-trunk="0">+994 Azerbaijan</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Bahamas</option>
+                    <option value="+973" data-lengths="8">+973 Bahrain</option>
+                    <option value="+880" data-lengths="10" data-trunk="0">+880 Bangladesh</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Barbados</option>
+                    <option value="+375" data-lengths="9" data-trunk="8">+375 Belarus</option>
+                    <option value="+32" data-lengths="9" data-trunk="0">+32 Belgium</option>
+                    <option value="+501" data-lengths="7">+501 Belize</option>
+                    <option value="+229" data-lengths="10">+229 Benin</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Bermuda</option>
+                    <option value="+975" data-lengths="8">+975 Bhutan</option>
+                    <option value="+591" data-lengths="8" data-trunk="0">+591 Bolivia</option>
+                    <option value="+387" data-lengths="8,9" data-trunk="0">+387 Bosnia &amp; Herzegovina</option>
+                    <option value="+267" data-lengths="8">+267 Botswana</option>
+                    <option value="+55" data-lengths="10,11" data-trunk="0">+55 Brazil</option>
+                    <option value="+246" data-lengths="7">+246 British Indian Ocean Territory</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 British Virgin Islands</option>
+                    <option value="+673" data-lengths="7">+673 Brunei</option>
+                    <option value="+359" data-lengths="8,9" data-trunk="0">+359 Bulgaria</option>
+                    <option value="+226" data-lengths="8">+226 Burkina Faso</option>
+                    <option value="+257" data-lengths="8">+257 Burundi</option>
+                    <option value="+855" data-lengths="8,9" data-trunk="0">+855 Cambodia</option>
+                    <option value="+237" data-lengths="9">+237 Cameroon</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Canada</option>
+                    <option value="+238" data-lengths="7">+238 Cape Verde</option>
+                    <option value="+599" data-lengths="7">+599 Caribbean Netherlands</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Cayman Islands</option>
+                    <option value="+236" data-lengths="8">+236 Central African Republic</option>
+                    <option value="+235" data-lengths="8">+235 Chad</option>
+                    <option value="+56" data-lengths="9">+56 Chile</option>
+                    <option value="+86" data-lengths="11" data-trunk="0">+86 China</option>
+                    <option value="+61" data-lengths="9" data-trunk="0">+61 Christmas Island</option>
+                    <option value="+61" data-lengths="9" data-trunk="0">+61 Cocos (Keeling) Islands</option>
+                    <option value="+57" data-lengths="10" data-trunk="0">+57 Colombia</option>
+                    <option value="+269" data-lengths="7">+269 Comoros</option>
+                    <option value="+242" data-lengths="9">+242 Congo - Brazzaville</option>
+                    <option value="+243" data-lengths="7,9" data-trunk="0">+243 Congo - Kinshasa</option>
+                    <option value="+682" data-lengths="5">+682 Cook Islands</option>
+                    <option value="+506" data-lengths="8">+506 Costa Rica</option>
+                    <option value="+385" data-lengths="8,9" data-trunk="0">+385 Croatia</option>
+                    <option value="+53" data-lengths="8" data-trunk="0">+53 Cuba</option>
+                    <option value="+599" data-lengths="7,8">+599 Curaçao</option>
+                    <option value="+357" data-lengths="8">+357 Cyprus</option>
+                    <option value="+420" data-lengths="9">+420 Czechia</option>
+                    <option value="+225" data-lengths="10">+225 Côte d’Ivoire</option>
+                    <option value="+45" data-lengths="8">+45 Denmark</option>
+                    <option value="+253" data-lengths="8">+253 Djibouti</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Dominica</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Dominican Republic</option>
+                    <option value="+593" data-lengths="9" data-trunk="0">+593 Ecuador</option>
+                    <option value="+20" data-lengths="10" data-trunk="0">+20 Egypt</option>
+                    <option value="+503" data-lengths="8">+503 El Salvador</option>
+                    <option value="+240" data-lengths="9">+240 Equatorial Guinea</option>
+                    <option value="+291" data-lengths="7" data-trunk="0">+291 Eritrea</option>
+                    <option value="+372" data-lengths="7,8">+372 Estonia</option>
+                    <option value="+268" data-lengths="8">+268 Eswatini</option>
+                    <option value="+251" data-lengths="9" data-trunk="0">+251 Ethiopia</option>
+                    <option value="+500" data-lengths="5">+500 Falkland Islands</option>
+                    <option value="+298" data-lengths="6">+298 Faroe Islands</option>
+                    <option value="+679" data-lengths="7">+679 Fiji</option>
+                    <option value="+358" data-lengths="6,7,8,9,10" data-trunk="0">+358 Finland</option>
+                    <option value="+33" data-lengths="9" data-trunk="0">+33 France</option>
+                    <option value="+594" data-lengths="9" data-trunk="0">+594 French Guiana</option>
+                    <option value="+689" data-lengths="8">+689 French Polynesia</option>
+                    <option value="+241" data-lengths="7,8">+241 Gabon</option>
+                    <option value="+220" data-lengths="7,9">+220 Gambia</option>
+                    <option value="+995" data-lengths="9" data-trunk="0">+995 Georgia</option>
+                    <option value="+49" data-lengths="10,11" data-trunk="0">+49 Germany</option>
+                    <option value="+233" data-lengths="9" data-trunk="0">+233 Ghana</option>
+                    <option value="+350" data-lengths="8">+350 Gibraltar</option>
+                    <option value="+30" data-lengths="10">+30 Greece</option>
+                    <option value="+299" data-lengths="6">+299 Greenland</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Grenada</option>
+                    <option value="+590" data-lengths="9" data-trunk="0">+590 Guadeloupe</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Guam</option>
+                    <option value="+502" data-lengths="8">+502 Guatemala</option>
+                    <option value="+44" data-lengths="10" data-trunk="0">+44 Guernsey</option>
+                    <option value="+224" data-lengths="9">+224 Guinea</option>
+                    <option value="+245" data-lengths="9">+245 Guinea-Bissau</option>
+                    <option value="+592" data-lengths="7">+592 Guyana</option>
+                    <option value="+509" data-lengths="8">+509 Haiti</option>
+                    <option value="+504" data-lengths="8">+504 Honduras</option>
+                    <option value="+852" data-lengths="8">+852 Hong Kong SAR China</option>
+                    <option value="+36" data-lengths="9" data-trunk="06">+36 Hungary</option>
+                    <option value="+354" data-lengths="7,9">+354 Iceland</option>
+                    <option value="+62" data-lengths="9,10,11,12" data-trunk="0">+62 Indonesia</option>
+                    <option value="+98" data-lengths="10" data-trunk="0">+98 Iran</option>
+                    <option value="+964" data-lengths="10" data-trunk="0">+964 Iraq</option>
+                    <option value="+353" data-lengths="9" data-trunk="0">+353 Ireland</option>
+                    <option value="+44" data-lengths="10" data-trunk="0">+44 Isle of Man</option>
+                    <option value="+972" data-lengths="9" data-trunk="0">+972 Israel</option>
+                    <option value="+39" data-lengths="9,10">+39 Italy</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Jamaica</option>
+                    <option value="+81" data-lengths="10" data-trunk="0">+81 Japan</option>
+                    <option value="+44" data-lengths="10" data-trunk="0">+44 Jersey</option>
+                    <option value="+962" data-lengths="9" data-trunk="0">+962 Jordan</option>
+                    <option value="+7" data-lengths="10" data-trunk="8">+7 Kazakhstan</option>
+                    <option value="+254" data-lengths="9" data-trunk="0">+254 Kenya</option>
+                    <option value="+686" data-lengths="8" data-trunk="0">+686 Kiribati</option>
+                    <option value="+383" data-lengths="8" data-trunk="0">+383 Kosovo</option>
+                    <option value="+965" data-lengths="8">+965 Kuwait</option>
+                    <option value="+996" data-lengths="9" data-trunk="0">+996 Kyrgyzstan</option>
+                    <option value="+856" data-lengths="9,10" data-trunk="0">+856 Laos</option>
+                    <option value="+371" data-lengths="8">+371 Latvia</option>
+                    <option value="+961" data-lengths="7,8" data-trunk="0">+961 Lebanon</option>
+                    <option value="+266" data-lengths="8">+266 Lesotho</option>
+                    <option value="+231" data-lengths="7,9" data-trunk="0">+231 Liberia</option>
+                    <option value="+218" data-lengths="9" data-trunk="0">+218 Libya</option>
+                    <option value="+423" data-lengths="7,9" data-trunk="0">+423 Liechtenstein</option>
+                    <option value="+370" data-lengths="8" data-trunk="0">+370 Lithuania</option>
+                    <option value="+352" data-lengths="9">+352 Luxembourg</option>
+                    <option value="+853" data-lengths="8">+853 Macao SAR China</option>
+                    <option value="+261" data-lengths="9" data-trunk="0">+261 Madagascar</option>
+                    <option value="+265" data-lengths="9" data-trunk="0">+265 Malawi</option>
+                    <option value="+60" data-lengths="9,10" data-trunk="0">+60 Malaysia</option>
+                    <option value="+960" data-lengths="7">+960 Maldives</option>
+                    <option value="+223" data-lengths="8">+223 Mali</option>
+                    <option value="+356" data-lengths="8">+356 Malta</option>
+                    <option value="+692" data-lengths="7" data-trunk="1">+692 Marshall Islands</option>
+                    <option value="+596" data-lengths="9" data-trunk="0">+596 Martinique</option>
+                    <option value="+222" data-lengths="8">+222 Mauritania</option>
+                    <option value="+230" data-lengths="8">+230 Mauritius</option>
+                    <option value="+262" data-lengths="9" data-trunk="0">+262 Mayotte</option>
+                    <option value="+52" data-lengths="10">+52 Mexico</option>
+                    <option value="+691" data-lengths="7">+691 Micronesia</option>
+                    <option value="+373" data-lengths="8" data-trunk="0">+373 Moldova</option>
+                    <option value="+377" data-lengths="8,9" data-trunk="0">+377 Monaco</option>
+                    <option value="+976" data-lengths="8" data-trunk="0">+976 Mongolia</option>
+                    <option value="+382" data-lengths="8" data-trunk="0">+382 Montenegro</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Montserrat</option>
+                    <option value="+212" data-lengths="9" data-trunk="0">+212 Morocco</option>
+                    <option value="+258" data-lengths="9">+258 Mozambique</option>
+                    <option value="+95" data-lengths="7,8,9,10" data-trunk="0">+95 Myanmar (Burma)</option>
+                    <option value="+264" data-lengths="9" data-trunk="0">+264 Namibia</option>
+                    <option value="+674" data-lengths="7">+674 Nauru</option>
+                    <option value="+977" data-lengths="10" data-trunk="0">+977 Nepal</option>
+                    <option value="+31" data-lengths="9,11" data-trunk="0">+31 Netherlands</option>
+                    <option value="+687" data-lengths="6">+687 New Caledonia</option>
+                    <option value="+64" data-lengths="8,9,10" data-trunk="0">+64 New Zealand</option>
+                    <option value="+505" data-lengths="8">+505 Nicaragua</option>
+                    <option value="+227" data-lengths="8">+227 Niger</option>
+                    <option value="+234" data-lengths="10" data-trunk="0">+234 Nigeria</option>
+                    <option value="+683" data-lengths="4,7">+683 Niue</option>
+                    <option value="+672" data-lengths="6">+672 Norfolk Island</option>
+                    <option value="+850" data-lengths="10" data-trunk="0">+850 North Korea</option>
+                    <option value="+389" data-lengths="8" data-trunk="0">+389 North Macedonia</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Northern Mariana Islands</option>
+                    <option value="+47" data-lengths="8">+47 Norway</option>
+                    <option value="+968" data-lengths="8">+968 Oman</option>
+                    <option value="+92" data-lengths="10" data-trunk="0">+92 Pakistan</option>
+                    <option value="+680" data-lengths="7">+680 Palau</option>
+                    <option value="+970" data-lengths="9" data-trunk="0">+970 Palestinian Territories</option>
+                    <option value="+507" data-lengths="7,8">+507 Panama</option>
+                    <option value="+675" data-lengths="8">+675 Papua New Guinea</option>
+                    <option value="+595" data-lengths="9" data-trunk="0">+595 Paraguay</option>
+                    <option value="+51" data-lengths="9" data-trunk="0">+51 Peru</option>
+                    <option value="+63" data-lengths="10" data-trunk="0">+63 Philippines</option>
+                    <option value="+48" data-lengths="9">+48 Poland</option>
+                    <option value="+351" data-lengths="9">+351 Portugal</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Puerto Rico</option>
+                    <option value="+974" data-lengths="8">+974 Qatar</option>
+                    <option value="+40" data-lengths="9" data-trunk="0">+40 Romania</option>
+                    <option value="+7" data-lengths="10" data-trunk="8">+7 Russia</option>
+                    <option value="+250" data-lengths="9" data-trunk="0">+250 Rwanda</option>
+                    <option value="+262" data-lengths="9" data-trunk="0">+262 Réunion</option>
+                    <option value="+685" data-lengths="7,10">+685 Samoa</option>
+                    <option value="+378" data-lengths="8">+378 San Marino</option>
+                    <option value="+966" data-lengths="9" data-trunk="0">+966 Saudi Arabia</option>
+                    <option value="+221" data-lengths="9">+221 Senegal</option>
+                    <option value="+381" data-lengths="8,9,10" data-trunk="0">+381 Serbia</option>
+                    <option value="+248" data-lengths="7">+248 Seychelles</option>
+                    <option value="+232" data-lengths="8" data-trunk="0">+232 Sierra Leone</option>
+                    <option value="+65" data-lengths="8">+65 Singapore</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Sint Maarten</option>
+                    <option value="+421" data-lengths="9" data-trunk="0">+421 Slovakia</option>
+                    <option value="+386" data-lengths="8" data-trunk="0">+386 Slovenia</option>
+                    <option value="+677" data-lengths="5,7">+677 Solomon Islands</option>
+                    <option value="+252" data-lengths="7,8,9" data-trunk="0">+252 Somalia</option>
+                    <option value="+27" data-lengths="5,6,7,8,9" data-trunk="0">+27 South Africa</option>
+                    <option value="+82" data-lengths="9,10" data-trunk="0">+82 South Korea</option>
+                    <option value="+211" data-lengths="9" data-trunk="0">+211 South Sudan</option>
+                    <option value="+34" data-lengths="9">+34 Spain</option>
+                    <option value="+94" data-lengths="9" data-trunk="0">+94 Sri Lanka</option>
+                    <option value="+590" data-lengths="9" data-trunk="0">+590 St Barthélemy</option>
+                    <option value="+290" data-lengths="5">+290 St Helena</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 St Kitts &amp; Nevis</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 St Lucia</option>
+                    <option value="+590" data-lengths="9" data-trunk="0">+590 St Martin</option>
+                    <option value="+508" data-lengths="6,9" data-trunk="0">+508 St Pierre &amp; Miquelon</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 St Vincent &amp; the Grenadines</option>
+                    <option value="+249" data-lengths="9" data-trunk="0">+249 Sudan</option>
+                    <option value="+597" data-lengths="7">+597 Suriname</option>
+                    <option value="+47" data-lengths="8">+47 Svalbard &amp; Jan Mayen</option>
+                    <option value="+46" data-lengths="9" data-trunk="0">+46 Sweden</option>
+                    <option value="+41" data-lengths="9" data-trunk="0">+41 Switzerland</option>
+                    <option value="+963" data-lengths="9" data-trunk="0">+963 Syria</option>
+                    <option value="+239" data-lengths="7">+239 São Tomé &amp; Príncipe</option>
+                    <option value="+886" data-lengths="9" data-trunk="0">+886 Taiwan</option>
+                    <option value="+992" data-lengths="9">+992 Tajikistan</option>
+                    <option value="+255" data-lengths="9" data-trunk="0">+255 Tanzania</option>
+                    <option value="+66" data-lengths="9" data-trunk="0">+66 Thailand</option>
+                    <option value="+670" data-lengths="8">+670 Timor-Leste</option>
+                    <option value="+228" data-lengths="8">+228 Togo</option>
+                    <option value="+690" data-lengths="4,5,6,7">+690 Tokelau</option>
+                    <option value="+676" data-lengths="7">+676 Tonga</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Trinidad &amp; Tobago</option>
+                    <option value="+216" data-lengths="8">+216 Tunisia</option>
+                    <option value="+993" data-lengths="8" data-trunk="8">+993 Turkmenistan</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 Turks &amp; Caicos Islands</option>
+                    <option value="+688" data-lengths="6,7">+688 Tuvalu</option>
+                    <option value="+90" data-lengths="10" data-trunk="0">+90 Türkiye</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 US Virgin Islands</option>
+                    <option value="+256" data-lengths="9" data-trunk="0">+256 Uganda</option>
+                    <option value="+380" data-lengths="9" data-trunk="0">+380 Ukraine</option>
+                    <option value="+971" data-lengths="9" data-trunk="0">+971 United Arab Emirates</option>
+                    <option value="+44" data-lengths="10" data-trunk="0">+44 United Kingdom</option>
+                    <option value="+1" data-lengths="10" data-trunk="1">+1 United States</option>
+                    <option value="+598" data-lengths="8" data-trunk="0">+598 Uruguay</option>
+                    <option value="+998" data-lengths="9">+998 Uzbekistan</option>
+                    <option value="+678" data-lengths="7">+678 Vanuatu</option>
+                    <option value="+39" data-lengths="9,10">+39 Vatican City</option>
+                    <option value="+58" data-lengths="10" data-trunk="0">+58 Venezuela</option>
+                    <option value="+84" data-lengths="9" data-trunk="0">+84 Vietnam</option>
+                    <option value="+681" data-lengths="6">+681 Wallis &amp; Futuna</option>
+                    <option value="+212" data-lengths="9" data-trunk="0">+212 Western Sahara</option>
+                    <option value="+967" data-lengths="9" data-trunk="0">+967 Yemen</option>
+                    <option value="+260" data-lengths="9" data-trunk="0">+260 Zambia</option>
+                    <option value="+263" data-lengths="9" data-trunk="0">+263 Zimbabwe</option>
+                    <option value="+358" data-lengths="6,7,8,9,10" data-trunk="0">+358 Åland Islands</option>
+                  </select>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel-national" placeholder="Local number" maxlength="30" required>
+                </div>
+              </div>
+              <div class="field"><label for="category">Product category</label><select id="category" name="product_category" required><option value="">Select a category</option><option>T-shirts</option><option>Polo shirts</option><option>Innerwear</option><option>Kidswear</option><option>Sportswear</option><option>Custom garments</option></select></div>
+              <div class="field"><label for="quantity">Quantity (pieces)</label><input id="quantity" name="quantity" type="number" inputmode="numeric" min="1" max="100000000" step="1" placeholder="Enter quantity" required></div>
+              <div class="field full"><label for="timeline">Delivery timeline</label><select id="timeline" name="delivery_timeline" required><option value="">Select a timeline</option><option>Within 4 weeks</option><option>4–8 weeks</option><option>8–12 weeks</option><option>More than 12 weeks</option><option>Flexible / to be discussed</option></select></div>
+              <div class="field full"><label for="requirements">Requirements</label><textarea id="requirements" name="message" rows="4" placeholder="Fabric, colours, sizes, finishes or destination" maxlength="3000" required></textarea></div>
+            </div>
+            <input type="checkbox" name="botcheck" hidden tabindex="-1" aria-label="Leave this blank">
+            <button class="button primary" type="submit" disabled>Check Enquiry</button>
+            <p id="form-status" class="form-status" role="status"></p>
+            <noscript><p class="form-note">Enable JavaScript to check an enquiry.</p></noscript>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="Texora Apparels home">
+          <img src="assets/images/texora-mark.svg" width="46" height="46" alt="">
+          <span>Texora<small>APPARELS</small></span>
+        </a>
+        <p>A fictional manufacturing and garment export website created as a web design demonstration.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Explore">
+        <h2>Explore</h2>
+        <a href="#about">About Texora</a><a href="#products">Product catalogue</a><a href="#gallery">Factory gallery</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Manufacturing and enquiries">
+        <h2>For buyers</h2>
+        <a href="#manufacturing">Manufacturing process</a><a href="#quality">Quality &amp; sustainability</a><a href="#enquiry">Bulk-order enquiry</a>
+      </nav>
+      <section class="footer-contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Tiruppur, Tamil Nadu, India</span></p>
+        <p id="contact-note">Phone and WhatsApp are unavailable in this demo.</p>
+        <a class="contact-link" id="phone-link" hidden><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Texora</span></a>
+        <a class="contact-link" id="whatsapp-link" hidden><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span>Chat on WhatsApp</span></a>
+      </section>
+    </div>
+    <div class="container footer-bottom">
+      <span>© Texora Apparels</span><span>Fictional demo · Illustrative photography</span>
+      <div class="footer-credit"><span>Designed &amp; Developed by Tirumeni Vikash</span><a href="https://tirumeniportfolio.vercel.app/">Get Your Business Website</a></div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <button class="lightbox-button lightbox-close" type="button" aria-label="Close image preview" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <button class="lightbox-button lightbox-prev" type="button" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <img id="lightbox-image" src="assets/images/factory-floor.webp" loading="lazy" alt="">
+      <button class="lightbox-button lightbox-next" type="button" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <p id="lightbox-caption" aria-live="polite"></p>
+    </div>
+  </dialog>
+</body>
+</html>
